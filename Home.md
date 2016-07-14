@@ -7,6 +7,7 @@ The [CompOmics](http://www.compomics.com) Crowd system is an attempt to make cro
 * [Setting up an ActiveMQ cloud instance (AWS)](https://github.com/compomics/compomics-crowd/wiki/Setting-up-ActiveMQ-in-AWS)
 
 *[Pushing spectra and pulling results](https://github.com/compomics/compomics-crowd/wiki/Operations)
+
 ----
 
 ## Summary
