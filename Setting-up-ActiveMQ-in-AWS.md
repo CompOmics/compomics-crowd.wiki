@@ -60,6 +60,9 @@ java -jar /home/ec2-user/pladipus/activeMQ/apache-activemq-5.11-SNAPSHOT/bin/act
 ```
 **Note** it is possible that ec2-user is not applicable for your chosen amazon instance. This is based on the t2.micro instance.
 
+You should see the following : 
+
+![Example_Processing_Screen](https://cloud.githubusercontent.com/assets/13090873/16839336/cd1426fc-49ce-11e6-93ae-1c8f01cfd932.png)
 
 ----
 
