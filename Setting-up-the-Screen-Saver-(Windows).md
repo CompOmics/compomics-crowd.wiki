@@ -16,6 +16,8 @@ Press the Windows key (![Windows Key](http://i.stack.imgur.com/B8Zit.png)) and t
 
 Click Settings and set the values to the ActiveMQ server instance. To set up such server using the Amazon Cloud, please refer to [this tutorial](https://github.com/compomics/compomics-crowd/wiki/Setting-up-ActiveMQ-in-AWS).
 
+![Screen Saver Settings](https://cloud.githubusercontent.com/assets/13090873/16838710/ee3e9820-49ca-11e6-87fa-422f67dd36dc.png)
+
 *Note* In order for this screen saver to work, it needs a working copy of DeNovoGUI and the path to the '.jar' file needs to be set in the properties as well. You can download DeNovoGUI for Windows [here](http://genesis.ugent.be/maven2/com/compomics/denovogui/DeNovoGUI/1.12.1/DeNovoGUI-1.12.1-windows.zip). Alternatively, the screen saver will attempt to download a version if none is present, but interrupting this process may lead to issues later on.
 
 ----
