@@ -67,7 +67,7 @@ java -jar /home/ec2-user/pladipus/activeMQ/apache-activemq-5.11-SNAPSHOT/bin/act
 
 The server should now have started. The webconsole is available at the public DNS (port 8161).
 
-![public DNS location]((https://cloud.githubusercontent.com/assets/13090873/16837354/2dec0da2-49c3-11e6-81e7-653d775f8135.png)
+![public DNS location](https://cloud.githubusercontent.com/assets/13090873/16837354/2dec0da2-49c3-11e6-81e7-653d775f8135.png)
 
 for example : 
 
